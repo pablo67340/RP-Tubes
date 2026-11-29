@@ -5,7 +5,8 @@
     "particle": "rptubes:blocks/mag_tube_side",
     "coil": "rptubes:blocks/mag_tube_coil",
     "coil_v": "rptubes:blocks/mag_tube_coil_v",
-    "coil_end": "rptubes:blocks/mag_tube_coil_end"
+    "coil_end": "rptubes:blocks/mag_tube_coil_end",
+    "paint_side": "rptubes:blocks/mag_tube_side_paint"
   },
   "elements": [
     {
@@ -28,7 +29,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         },
         "down": {
@@ -39,7 +39,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         }
       }
@@ -64,7 +63,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         },
         "up": {
@@ -75,7 +73,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         }
       }
@@ -100,7 +97,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         },
         "south": {
@@ -111,7 +107,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         }
       }
@@ -136,7 +131,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         },
         "north": {
@@ -147,7 +141,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         }
       }
@@ -213,6 +206,150 @@
         },
         "down": {
           "texture": "#coil_v"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        12,
+        4
+      ],
+      "to": [
+        16,
+        12,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        4
+      ],
+      "to": [
+        16,
+        4,
+        12
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        4
+      ],
+      "to": [
+        16,
+        12,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        12
+      ],
+      "to": [
+        16,
+        12,
+        12
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        },
+        "north": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
         }
       }
     }

@@ -2,7 +2,8 @@
   "parent": "minecraft:block/block",
   "textures": {
     "side": "rptubes:blocks/mag_tube_side",
-    "particle": "rptubes:blocks/mag_tube_side"
+    "particle": "rptubes:blocks/mag_tube_side",
+    "paint_side": "rptubes:blocks/mag_tube_side_paint"
   },
   "elements": [
     {
@@ -24,7 +25,139 @@
             12,
             4
           ],
+          "texture": "#side"
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        4,
+        4
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ],
+          "texture": "#side"
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ],
+          "texture": "#side"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        4,
+        12,
+        4
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ],
           "texture": "#side",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ],
+          "texture": "#side",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        4
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ],
+          "texture": "#side",
+          "rotation": 90
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ],
+          "texture": "#side",
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        12,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        4
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            0,
+            12,
+            4
+          ],
+          "texture": "#paint_side",
           "tintindex": 0
         },
         "down": {
@@ -34,7 +167,7 @@
             12,
             4
           ],
-          "texture": "#side",
+          "texture": "#paint_side",
           "tintindex": 0
         }
       }
@@ -58,7 +191,7 @@
             12,
             4
           ],
-          "texture": "#side",
+          "texture": "#paint_side",
           "tintindex": 0
         },
         "up": {
@@ -68,7 +201,7 @@
             12,
             4
           ],
-          "texture": "#side",
+          "texture": "#paint_side",
           "tintindex": 0
         }
       }
@@ -92,7 +225,7 @@
             12,
             4
           ],
-          "texture": "#side",
+          "texture": "#paint_side",
           "tintindex": 0,
           "rotation": 90
         },
@@ -103,7 +236,7 @@
             12,
             4
           ],
-          "texture": "#side",
+          "texture": "#paint_side",
           "tintindex": 0,
           "rotation": 90
         }
@@ -128,7 +261,7 @@
             12,
             4
           ],
-          "texture": "#side",
+          "texture": "#paint_side",
           "tintindex": 0,
           "rotation": 90
         },
@@ -139,7 +272,7 @@
             12,
             4
           ],
-          "texture": "#side",
+          "texture": "#paint_side",
           "tintindex": 0,
           "rotation": 90
         }

@@ -1,3 +1,18 @@
+# RP-Tubes 1.5.3
+
+Replace `rptubes-1.5.2.jar` with `rptubes-1.5.3.jar`.
+
+## Fixed
+
+- **Painted tubes no longer show a colored cube.** Dyeing a tube used to draw
+  a see-through colored box inside every segment. It is gone.
+- **Paint tints the tube instead of darkening it.** The dye color now shows on
+  the tube's orange frame, so a blue tube looks blue instead of black. The
+  redstone line, the Restriction Tube band and the Mag Tube coils keep their
+  own colors.
+- Painted tubes look the same in your inventory and inside CB Multipart blocks.
+- Minecraft 1.7.10 is unchanged, since tubes cannot be painted there.
+
 # RP-Tubes 1.5.2
 
 Replace `rptubes-1.5.1.jar` with `rptubes-1.5.2.jar`. Only Minecraft 1.7.10

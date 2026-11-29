@@ -44,17 +44,19 @@ public final class ClientSetup {
         BlockEntityRendererRegistry.INSTANCE.register(ModBlockEntities.MAG_TUBE, TubeItemRenderer::new);
 
         ColorProviderRegistry.BLOCK.register((state, world, pos, tint) -> {
+            boolean mag = state.getBlock() instanceof com.rptubes.block.MagTubeBlock;
             if (world == null || pos == null) {
-                return 0xFFFFFF;
+                return PaintColors.tubeTint(0, mag);
             }
             net.minecraft.world.level.block.entity.BlockEntity te = world.getBlockEntity(pos);
             if (te instanceof PneumaticTubeBlockEntity) {
-                return PaintColors.rgb(((PneumaticTubeBlockEntity) te).getPaintColor());
+                return PaintColors.tubeTint(((PneumaticTubeBlockEntity) te).getPaintColor(), mag);
             }
-            return 0xFFFFFF;
+            return PaintColors.tubeTint(0, mag);
         }, ModBlocks.PNEUMATIC_TUBE, ModBlocks.REDSTONE_TUBE, ModBlocks.RESTRICTION_TUBE, ModBlocks.MAG_TUBE);
 
-        ColorProviderRegistry.ITEM.register((stack, tint) -> PaintColors.rgb(DyeHelper.readPaint(stack)),
+        ColorProviderRegistry.ITEM.register((stack, tint) -> PaintColors.tubeTint(DyeHelper.readPaint(stack),
+                        stack.getItem() == ModItems.MAG_TUBE),
                 ModItems.PNEUMATIC_TUBE, ModItems.REDSTONE_TUBE, ModItems.RESTRICTION_TUBE, ModItems.MAG_TUBE);
     }
 }

@@ -6,7 +6,8 @@
     "particle": "rptubes:block/mag_tube_side",
     "coil": "rptubes:block/mag_tube_coil",
     "coil_v": "rptubes:block/mag_tube_coil_v",
-    "coil_end": "rptubes:block/mag_tube_coil_end"
+    "coil_end": "rptubes:block/mag_tube_coil_end",
+    "paint_side": "rptubes:block/mag_tube_side_paint"
   },
   "elements": [
     {
@@ -28,8 +29,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         },
         "down": {
           "uv": [
@@ -38,8 +38,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         }
       }
     },
@@ -62,8 +61,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         },
         "up": {
           "uv": [
@@ -72,8 +70,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         }
       }
     },
@@ -97,7 +94,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         },
         "east": {
@@ -108,7 +104,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         }
       }
@@ -133,7 +128,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         },
         "west": {
@@ -144,7 +138,6 @@
             16
           ],
           "texture": "#side",
-          "tintindex": 0,
           "rotation": 90
         }
       }
@@ -210,6 +203,146 @@
         },
         "down": {
           "texture": "#coil"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        12,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        4,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        4,
+        12,
+        16
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        16
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0,
+          "rotation": 90
         }
       }
     }

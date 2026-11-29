@@ -69,14 +69,15 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void onBlockColors(ColorHandlerEvent.Block event) {
         event.getBlockColors().registerBlockColorHandler((state, world, pos, tint) -> {
+            boolean mag = state.getBlock() instanceof com.rptubes.block.MagTubeBlock;
             if (world == null || pos == null) {
-                return 0xFFFFFF;
+                return PaintColors.tubeTint(0, mag);
             }
             Object te = com.rptubes.tube.TubeAccess.connectable(world.getTileEntity(pos));
             if (te instanceof PneumaticTubeBlockEntity) {
-                return PaintColors.rgb(((PneumaticTubeBlockEntity) te).getPaintColor());
+                return PaintColors.tubeTint(((PneumaticTubeBlockEntity) te).getPaintColor(), mag);
             }
-            return 0xFFFFFF;
+            return PaintColors.tubeTint(0, mag);
         }, ModBlocks.PNEUMATIC_TUBE.get(), ModBlocks.REDSTONE_TUBE.get(), ModBlocks.RESTRICTION_TUBE.get(),
                 ModBlocks.MAG_TUBE.get());
     }
@@ -84,10 +85,11 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void onItemColors(ColorHandlerEvent.Item event) {
         event.getItemColors().registerItemColorHandler((stack, tint) -> {
+            boolean mag = stack.getItem() == ModItems.MAG_TUBE.get();
             if (stack.hasTagCompound()) {
-                return PaintColors.rgb(stack.getTagCompound().getByte("pCol"));
+                return PaintColors.tubeTint(stack.getTagCompound().getByte("pCol"), mag);
             }
-            return 0xFFFFFF;
+            return PaintColors.tubeTint(0, mag);
         }, ModItems.PNEUMATIC_TUBE.get(), ModItems.REDSTONE_TUBE.get(), ModItems.RESTRICTION_TUBE.get(),
                 ModItems.MAG_TUBE.get());
     }

@@ -32,13 +32,17 @@ public enum TubePaintTintSource implements ItemTintSource {
     @Override
     //? if fabric {
     /^public int calculate(ItemStack stack, ClientLevel level, LivingEntity entity) {
-        return PaintColors.rgb(DyeHelper.readPaint(stack));
+        return PaintColors.tubeTint(DyeHelper.readPaint(stack), isMag(stack));
     ^///?} else {
     public int calculate(ItemStack stack, @Nullable ClientLevel level, @Nullable LivingEntity entity) {
         CustomData data = stack.get(DataComponents.CUSTOM_DATA);
-        int rgb = data == null ? 0xFFFFFF : PaintColors.rgb(data.copyTag().getByteOr("pCol", (byte) 0));
-        return ARGB.opaque(rgb);
+        int paint = data == null ? 0 : data.copyTag().getByteOr("pCol", (byte) 0);
+        return ARGB.opaque(PaintColors.tubeTint(paint, isMag(stack)));
     //?}
+    }
+
+    private static boolean isMag(ItemStack stack) {
+        return net.minecraft.world.level.block.Block.byItem(stack.getItem()) instanceof com.rptubes.block.MagTubeBlock;
     }
 
     @Override

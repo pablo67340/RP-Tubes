@@ -3,7 +3,8 @@
   "parent": "minecraft:block/block",
   "textures": {
     "end": "rptubes:block/redstone_tube_end_p3",
-    "particle": "rptubes:block/redstone_tube_side_p3"
+    "particle": "rptubes:block/redstone_tube_side_p3",
+    "paint_end": "rptubes:block/redstone_tube_end_paint"
   },
   "elements": [
     {
@@ -25,7 +26,39 @@
             12,
             12
           ],
-          "texture": "#end",
+          "texture": "#end"
+        },
+        "south": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#end"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        4
+      ],
+      "to": [
+        12,
+        12,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            4,
+            12,
+            12
+          ],
+          "texture": "#paint_end",
           "tintindex": 0
         },
         "south": {
@@ -35,7 +68,7 @@
             12,
             12
           ],
-          "texture": "#end",
+          "texture": "#paint_end",
           "tintindex": 0
         }
       }

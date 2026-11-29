@@ -5,7 +5,8 @@
     "particle": "rptubes:blocks/mag_tube_side",
     "coil": "rptubes:blocks/mag_tube_coil",
     "coil_v": "rptubes:blocks/mag_tube_coil_v",
-    "coil_end": "rptubes:blocks/mag_tube_coil_end"
+    "coil_end": "rptubes:blocks/mag_tube_coil_end",
+    "paint_side": "rptubes:blocks/mag_tube_side_paint"
   },
   "elements": [
     {
@@ -27,8 +28,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         },
         "east": {
           "uv": [
@@ -37,8 +37,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         }
       }
     },
@@ -61,8 +60,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         },
         "west": {
           "uv": [
@@ -71,8 +69,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         }
       }
     },
@@ -95,8 +92,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         },
         "south": {
           "uv": [
@@ -105,8 +101,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         }
       }
     },
@@ -129,8 +124,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         },
         "north": {
           "uv": [
@@ -139,8 +133,7 @@
             12,
             16
           ],
-          "texture": "#side",
-          "tintindex": 0
+          "texture": "#side"
         }
       }
     },
@@ -205,6 +198,142 @@
         },
         "down": {
           "texture": "#coil_end"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        4,
+        16,
+        12
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        16,
+        12
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        16,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        12
+      ],
+      "to": [
+        12,
+        16,
+        12
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
+        },
+        "north": {
+          "uv": [
+            4,
+            0,
+            12,
+            16
+          ],
+          "texture": "#paint_side",
+          "tintindex": 0
         }
       }
     }
