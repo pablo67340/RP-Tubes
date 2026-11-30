@@ -1,3 +1,14 @@
+# RP-Tubes 1.5.4
+
+Replace `rptubes-1.5.3.jar` with `rptubes-1.5.4.jar`. Only Minecraft 1.7.10
+changes; every other version is the same as 1.5.3.
+
+## Fixed (1.7.10)
+
+- **The Alloy Furnace no longer crashes the game.** Opening its GUI, breaking
+  it and finishing a smelt all crashed whenever a slot was emptied. Brass
+  ingots can be made again: 3 copper ingots and 1 tin ingot make 4 brass.
+
 # RP-Tubes 1.5.3
 
 Replace `rptubes-1.5.2.jar` with `rptubes-1.5.3.jar`.

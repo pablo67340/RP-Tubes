@@ -197,7 +197,7 @@ public class AlloyFurnaceBlockEntity extends CompatTileEntity implements DropsCo
     @Override
     public void setInventorySlotContents(int slot, ItemStack stack) {
         this.items[slot] = stack;
-        if (stack.stackSize > this.getInventoryStackLimit()) {
+        if (stack != null && stack.stackSize > this.getInventoryStackLimit()) {
             stack.stackSize = this.getInventoryStackLimit();
         }
         this.markDirty();
